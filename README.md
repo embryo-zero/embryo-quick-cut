@@ -1,3 +1,10 @@
+<!-- embryo-brand -->
+# Embryo Quick Cut
+
+**Embryo Quick Cut** is Embryo-Zero's fork of [LosslessCut](https://github.com/mifi/lossless-cut), made by Embryo Zero Backyard Data Center Corporation. Our changes are on the `embryo` branch; see [EMBRYO.md](EMBRYO.md), [LEGAL.md](LEGAL.md) and [CHANGES-EMBRYO.md](CHANGES-EMBRYO.md). The original project's README follows unchanged, with its authors' credits.
+
+---
+
 <div align="center">
 	<br>
   <p><a href="https://losslesscut.app/"><img src="src/renderer/src/icon.svg" width="120" alt="LosslessCut" /></a></p>

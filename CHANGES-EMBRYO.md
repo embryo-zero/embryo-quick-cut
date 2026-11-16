@@ -5,3 +5,4 @@ Forked from v3.70.2-75-g4c7ab1cb (commit 4c7ab1cb) on 2026-11-16. All changes ar
 | Date | Files | Change |
 |---|---|---|
 | 2026-11-16 | EMBRYO.md, LEGAL.md, CHANGES-EMBRYO.md (new) | Fork notes, legal notes and this list. No original file changed yet. |
+| 2026-11-16 | README.md | Embryo name at the top; the original README follows unchanged |
